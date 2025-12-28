@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel privado</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+<h2>Panel privado</h2>
+
+<!-- BUSCAR -->
+<section>
+  <h3>🔍 Buscar producto</h3>
+  <input id="searchId" placeholder="VEST001">
+  <button id="btnBuscar">Buscar</button>
+  <div id="resultado"></div>
+</section>
+
+<hr>
+
+<!-- INSERTAR -->
+<section>
+  <h3>➕ Insertar nueva prenda</h3>
+
+  <input id="newName" placeholder="Nombre">
+  <input id="newPrice" type="number" placeholder="Precio">
+  <input id="newSize" placeholder="Talla">
+  <input id="newColor" placeholder="Color">
+  <input id="newStock" type="number" placeholder="Stock">
+  <input type="file" id="newImage">
+
+  <button id="btnInsertar">Guardar prenda</button>
+</section>
+
+<hr>
+
+<button id="btnLogout">Cerrar sesión</button>
+
+<script type="module" src="js/panel.js"></script>
+</body>
+</html>
